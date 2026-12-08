@@ -30,6 +30,15 @@ I build systems that hold up in production.
   <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,python,fastapi,go,react,nextjs,postgres,mongodb,redis,kafka,rabbitmq,docker,kubernetes,aws&perline=8" alt="Tech Stack Icons" />
 </p>
 
+### 🚀 Featured Projects
+
+| Project | Highlights | Stack |
+| :--- | :--- | :--- |
+| [**K2W-system**](https://github.com/congtran18/K2W-system) | AI-driven content orchestration & multi-site publishing monorepo |      |
+| [**lendloop**](https://github.com/congtran18/lendloop) | Neighborhood tool-lending app with clean ports-and-adapters architecture |      |
+| [**math-solve**](https://github.com/congtran18/math-solve) | OCR equation scanning, symbolic math solving & dynamic graphing |      |
+| [**todo-ecr-ecs-cluster**](https://github.com/congtran18/todo-ecr-ecs-cluster) | Containerized Node.js service on AWS ECR & ECS Fargate with IaC |     |
+
 ### 📊 Stats
 
 <p align="center">
