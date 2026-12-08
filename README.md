@@ -19,7 +19,7 @@
 
 ### About
 
-I'm **Trần Văn Thành Công (Cong Tran)**, a Senior Software Engineer based in **Da Nang, Vietnam (UTC+7)** with **5+ years** building production systems across **Node.js (NestJS)**, **Python (FastAPI)**, **TypeScript**, and **React / Next.js**.
+I'm **Cong Tran**, a Senior Software Engineer based in **Da Nang, Vietnam (UTC+7)** with **5+ years** building production systems across **Node.js (NestJS)**, **Python (FastAPI)**, **TypeScript**, and **React / Next.js**.
 
 Most of my work lives at the intersection of **high-concurrency backend APIs**, **queue-based data ingestion** (`RabbitMQ`, `Kafka`, `BullMQ`, `Redis`), **schema-validated LLM/RAG extraction pipelines**, and **cloud infrastructure** on AWS & GCP.
 
