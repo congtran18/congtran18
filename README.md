@@ -34,10 +34,10 @@ I build systems that hold up in production.
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| [**K2W-system**](https://github.com/congtran18/K2W-system) | AI-driven content orchestration & multi-site publishing monorepo |      |
-| [**lendloop**](https://github.com/congtran18/lendloop) | Neighborhood tool-lending app with clean ports-and-adapters architecture |      |
-| [**math-solve**](https://github.com/congtran18/math-solve) | OCR equation scanning, symbolic math solving & dynamic graphing |      |
-| [**todo-ecr-ecs-cluster**](https://github.com/congtran18/todo-ecr-ecs-cluster) | Containerized Node.js service on AWS ECR & ECS Fargate with IaC |     |
+| [**K2W-system**](https://github.com/congtran18/K2W-system) | AI-driven content orchestration & multi-site publishing monorepo | `TypeScript` `Next.js` `Turborepo` `Supabase` `Docker` |
+| [**lendloop**](https://github.com/congtran18/lendloop) | Neighborhood tool-lending app with clean ports-and-adapters architecture | `Next.js` `TypeScript` `Convex` `Clerk` `n8n` |
+| [**math-solve**](https://github.com/congtran18/math-solve) | OCR equation scanning, symbolic math solving & dynamic graphing | `React` `TypeScript` `Vite` `Plotly` `Docker` |
+| [**todo-ecr-ecs-cluster**](https://github.com/congtran18/todo-ecr-ecs-cluster) | Containerized Node.js service on AWS ECR & ECS Fargate with IaC | `Terraform` `AWS ECS` `Docker` `Jenkins` |
 
 ### 📊 Stats
 
