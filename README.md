@@ -6,26 +6,15 @@
   <code>Designing resilient backends, high-throughput pipelines, and AI workflows in production</code>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=congtran18&label=PROFILE%20VIEWS&color=0ea5e9&style=flat-square" alt="Profile Views" />
-  <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/1ca4a18c39a048f9957bd2738a5c8cf1">
-    <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-f59e0b?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Solutions Architect - Associate" />
-  </a>
-  <img src="https://img.shields.io/badge/EXPERIENCE-5%2B%20YEARS-8b5cf6?style=flat-square" alt="5+ Years Experience" />
-  <img src="https://img.shields.io/badge/LOCATION-DA%20NANG%2C%20VN-10b981?style=flat-square" alt="Da Nang, Vietnam" />
-</p>
-
 ---
 
 ### About
 
-I'm **Cong Tran**, a Senior Software Engineer based in **Da Nang, Vietnam (UTC+7)** with **5+ years** building production systems across **Node.js (NestJS)**, **Python (FastAPI)**, **TypeScript**, and **React / Next.js**.
-
-Most of my work lives at the intersection of **high-concurrency backend APIs**, **queue-based data ingestion** (`RabbitMQ`, `Kafka`, `BullMQ`, `Redis`), **schema-validated LLM/RAG extraction pipelines**, and **cloud infrastructure** on AWS & GCP.
+I'm **Cong Tran**, a Senior Software Engineer with **5+ years** building production systems across **Node.js (NestJS)**, **Python (FastAPI)**, **TypeScript**, and **React / Next.js**.
 
 - **Architecture & APIs** — Microservices, gRPC/REST, CQRS & Outbox patterns, Temporal.io, idempotent payment & webhook state machines
 - **Data & Queues** — High-throughput ingestion workers (`RabbitMQ`, `Kafka`, `BullMQ`, `Redis`), Elasticsearch, BigQuery & PostgreSQL
-- **AI Engineering** — Production Gemini & OpenAI structured JSON extraction, RAG pipelines, Vector DBs, semantic caching
+- **AI Engineering** — Schema-validated Gemini & OpenAI structured JSON extraction, RAG pipelines, Vector DBs, semantic caching
 - **Cloud & DevSecOps** — AWS Certified Solutions Architect (SAA), GCP, Docker, Kubernetes, Terraform, secretless OIDC CI/CD
 
 ---
@@ -40,7 +29,7 @@ Most of my work lives at the intersection of **high-concurrency backend APIs**, 
 ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776ab)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=009688)
 ![Go](https://img.shields.io/badge/Go-0f172a?style=flat-square&logo=go&logoColor=00add8)
-![gRPC](https://img.shields.io/badge/gRPC-0f172a?style=flat-square&logo=googlecloud&logoColor=244c5a)
+![gRPC](https://img.shields.io/badge/gRPC-0f172a?style=flat-square)
 
 **Data, Queues & Storage**
 
@@ -71,9 +60,6 @@ Most of my work lives at the intersection of **high-concurrency backend APIs**, 
 <p>
   <a href="mailto:tranvanthanhcooong@gmail.com">
     <img src="https://img.shields.io/badge/Email-tranvanthanhcooong%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/congtran18">
-    <img src="https://img.shields.io/badge/GitHub-congtran18-6366f1?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/1ca4a18c39a048f9957bd2738a5c8cf1">
     <img src="https://img.shields.io/badge/AWS%20SAA-Verify%20Credential-f59e0b?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Credential" />
