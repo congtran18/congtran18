@@ -8,7 +8,7 @@ I'm **Cong Tran**, a Software Engineer with **5+ years** of experience turning c
 
 - **Data & Analytics Pipelines** — High-volume event ingestion, cleaning, and rollups in Go, ClickHouse, BigQuery, and PostgreSQL powering BI, experimentation, and release health
 - **Backend & Distributed Systems** — NestJS & FastAPI microservices, gRPC/REST APIs, idempotent payment webhooks, and RabbitMQ / Kafka / BullMQ / Redis queues
-- **AI & Search** — Structured JSON extraction pipelines (Gemini / OpenAI), RAG workflows, Vector DBs, and Elasticsearch / MongoDB 2dsphere search
+- **AI Agents & Search** — Product AI agents & tool-calling workflows, structured JSON extraction (Gemini / OpenAI), RAG pipelines, Vector DBs, and Elasticsearch / MongoDB 2dsphere search
 - **Cloud & Full-Stack** — AWS (Certified Solutions Architect – Associate), GCP, Docker, Kubernetes OIDC CI/CD, Terraform, and React / Next.js
 
 ---
