@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <code>Building analytics data pipelines, backend services, and full-stack web applications</code>
+  <code>5+ years in production · Cross-timezone delivery across VN, US, EU &amp; JP</code>
 </p>
 
 ---
 
 ### About
 
-I'm **Cong Tran**, a Software Engineer with **5+ years** building analytics data pipelines, backend services, and full-stack web applications across **Go**, **TypeScript**, **Python**, and **AWS**.
+I'm **Cong Tran**, a Software Engineer focused on **analytics data pipelines**, **backend services**, and **full-stack web applications** across **Go**, **TypeScript**, **Python**, and **AWS**.
 
 - **Data & Analytics Pipelines** — High-volume event ingestion, cleaning, and rollups in `ClickHouse`, `BigQuery`, and `PostgreSQL` powering BI, A/B testing, and release health
 - **Backend & Distributed Systems** — `NestJS` & `FastAPI` microservices, gRPC/REST APIs, idempotent payment webhooks, and `RabbitMQ` / `Kafka` / `BullMQ` / `Redis` queues
