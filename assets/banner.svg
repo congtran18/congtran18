@@ -53,8 +53,8 @@
     </filter>
 
     <filter id="glowTitle" x="-15%" y="-30%" width="130%" height="160%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.22  0 0 0 0 0.74  0 0 0 0 0.97  0 0 0 0.35 0" result="coloredBlur"/>
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.22  0 0 0 0 0.74  0 0 0 0 0.97  0 0 0 0.22 0" result="coloredBlur"/>
       <feMerge>
         <feMergeNode in="coloredBlur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -74,23 +74,23 @@
     <rect width="1200" height="320" fill="url(#ambientLeft)"/>
     <rect width="1200" height="320" fill="url(#ambientRight)"/>
 
-    <!-- Top-Left Terminal Pill -->
+    <!-- Top-Left Location Pill -->
     <g transform="translate(72, 42)">
-      <rect width="234" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <rect width="166" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
       <circle cx="16" cy="14" r="4" fill="#10b981">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
       </circle>
-      <text x="29" y="18" fill="#94a3b8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">PRODUCTION // UTC+7</text>
+      <text x="29" y="18" fill="#94a3b8" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">DA NANG · UTC+7</text>
     </g>
 
     <!-- Main Hero Name -->
     <text x="72" y="132" fill="url(#titleGrad)" filter="url(#glowTitle)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="2.5">CONG TRAN</text>
 
     <!-- Role Line -->
-    <text x="74" y="168" fill="#e2e8f0" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="17.5" font-weight="500" letter-spacing="0.3">Senior Software Engineer  ·  Backend &amp; Distributed Systems</text>
+    <text x="74" y="168" fill="#e2e8f0" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="17.5" font-weight="500" letter-spacing="0.3">Software Engineer  ·  Data Pipelines, Backend &amp; Full-Stack</text>
 
     <!-- Stack Sub-line -->
-    <text x="74" y="198" fill="#64748b" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" letter-spacing="0.4">NestJS · FastAPI · Kafka &amp; Queues · AI/RAG Pipelines · AWS Certified SAA</text>
+    <text x="74" y="198" fill="#64748b" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5" letter-spacing="0.4">Go · TypeScript · Python · ClickHouse · AWS Certified SAA</text>
 
     <!-- Bottom Sleek Architecture Data-Stream Rail (Original, non-EEG) -->
     <g opacity="0.95">
