@@ -2,20 +2,14 @@
   <img src="./assets/banner.svg" alt="Cong Tran - Software Engineer" width="100%" />
 </p>
 
-<p align="center">
-  <code>5+ years in production · Cross-timezone delivery across VN, US, EU &amp; JP</code>
-</p>
-
----
-
 ### About
 
-I'm **Cong Tran**, a Software Engineer focused on **analytics data pipelines**, **backend services**, and **full-stack web applications** across **Go**, **TypeScript**, **Python**, and **AWS**.
+I'm **Cong Tran**, a Software Engineer with **5+ years** of experience turning complex product and data requirements into reliable production systems.
 
-- **Data & Analytics Pipelines** — High-volume event ingestion, cleaning, and rollups in `ClickHouse`, `BigQuery`, and `PostgreSQL` powering BI, A/B testing, and release health
-- **Backend & Distributed Systems** — `NestJS` & `FastAPI` microservices, gRPC/REST APIs, idempotent payment webhooks, and `RabbitMQ` / `Kafka` / `BullMQ` / `Redis` queues
-- **AI & Search** — Structured JSON extraction pipelines (`Gemini` / `OpenAI`), RAG workflows, Vector DBs, and `Elasticsearch` / `MongoDB 2dsphere` search
-- **Cloud & Full-Stack** — `AWS` (Certified Solutions Architect – Associate), `GCP`, `Docker`, `Kubernetes` OIDC CI/CD, `Terraform`, and `React` / `Next.js`
+- **Data & Analytics Pipelines** — High-volume event ingestion, cleaning, and rollups in Go, ClickHouse, BigQuery, and PostgreSQL powering BI, experimentation, and release health
+- **Backend & Distributed Systems** — NestJS & FastAPI microservices, gRPC/REST APIs, idempotent payment webhooks, and RabbitMQ / Kafka / BullMQ / Redis queues
+- **AI & Search** — Structured JSON extraction pipelines (Gemini / OpenAI), RAG workflows, Vector DBs, and Elasticsearch / MongoDB 2dsphere search
+- **Cloud & Full-Stack** — AWS (Certified Solutions Architect – Associate), GCP, Docker, Kubernetes OIDC CI/CD, Terraform, and React / Next.js
 
 ---
 
