@@ -56,6 +56,9 @@ I'm **Cong Tran**, a Software Engineer with **5+ years** of experience turning c
   <a href="https://congtran.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-congtran.pages.dev-2563eb?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://www.linkedin.com/in/congtran18">
+    <img src="https://img.shields.io/badge/LinkedIn-congtran18-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:tranvanthanhcooong@gmail.com">
     <img src="https://img.shields.io/badge/Email-tranvanthanhcooong%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
